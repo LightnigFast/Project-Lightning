@@ -1827,6 +1827,20 @@
       "nombre_fix": "Pro Evolution Soccer 2017 - bypass",
       "custom_images": {}
     },
+	"592580": {
+      "name": "PRO EVOLUTION SOCCER 2018",
+      "launch_steam": false,
+      "launch_exe": true,
+	  "exclusion": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": [ "DirectX 11", "VC Redist 2017"],
+      "errores": [
+        "If the game shows errors when opening, you need to install DirectX 11 and VC Redist 2018.",
+		"The game don't work with steam, you need to launch it with the exe called PES2018.exe"
+      ],
+      "nombre_fix": "Pro Evolution Soccer 2017 - bypass",
+      "custom_images": {}
+    },
     "1904540": {
       "name": "Football Manager 2023",
       "launch_steam": true,
