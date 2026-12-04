@@ -1815,18 +1815,6 @@
 		  "cover_image": "https://cdn2.steamgriddb.com/grid/16f25b46149ce0369f6b9d856d0abe25.jpg"
 	  }
     },
-	"456610": {
-      "name": "Pro Evolution Soccer 2017",
-      "launch_steam": true,
-      "launch_exe": true,
-      "comentarios": "Enjoy the game ♥",
-      "programas_necesarios": [ "DirectX 11", "VC Redist 2017"],
-      "errores": [
-        "If the game shows errors when opening, you need to install DirectX 11 and VC Redist 2017."
-      ],
-      "nombre_fix": "Pro Evolution Soccer 2017 - bypass",
-      "custom_images": {}
-    },
 	"592580": {
       "name": "PRO EVOLUTION SOCCER 2018",
       "launch_steam": false,
@@ -1837,6 +1825,18 @@
       "errores": [
         "If the game shows errors when opening, you need to install DirectX 11 and VC Redist 2018.",
 		"The game don't work with steam, you need to launch it with the exe called PES2018.exe"
+      ],
+      "nombre_fix": "Pro Evolution Soccer 2017 - bypass",
+      "custom_images": {}
+    },
+	"456610": {
+      "name": "Pro Evolution Soccer 2017",
+      "launch_steam": true,
+      "launch_exe": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": [ "DirectX 11", "VC Redist 2017"],
+      "errores": [
+        "If the game shows errors when opening, you need to install DirectX 11 and VC Redist 2017."
       ],
       "nombre_fix": "Pro Evolution Soccer 2017 - bypass",
       "custom_images": {}
