@@ -1815,6 +1815,19 @@
 		  "cover_image": "https://cdn2.steamgriddb.com/grid/16f25b46149ce0369f6b9d856d0abe25.jpg"
 	  }
     },
+	"770240": {
+      "name": "PRO EVOLUTION SOCCER 2019",
+      "launch_steam": true,
+      "launch_exe": true,
+	  "exclusion": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": [ "DirectX 11", "VC Redist 2017"],
+      "errores": [
+        "If the game shows errors when opening, you need to install DirectX 11 and VC Redist 2017."
+      ],
+      "nombre_fix": "Pro Evolution Soccer 2019 - bypass",
+      "custom_images": {}
+    },
 	"592580": {
       "name": "PRO EVOLUTION SOCCER 2018",
       "launch_steam": false,
