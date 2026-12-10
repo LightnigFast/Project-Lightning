@@ -1979,7 +1979,11 @@
         "If the game shows errors when opening, you need to install DirectX and VC Redist."
       ],
       "nombre_fix": "Cricket 26 - The Official Game of the Ashes",
-      "custom_images": {}
+      "custom_images": {
+        "cover_image": "https://shared.steamstatic.com/store_item_assets/steam/apps/3468650/a0a0e8bd57ff492637f49973f310838306c59315/library_capsule_2x.jpg?t=1763477585",
+		"hero_image_x2": "https://cdn2.steamgriddb.com/hero/9580670de3b6237ec7e92fa408e220e1.png",
+		"logo_img": "https://cdn2.steamgriddb.com/logo/5c101dad00d371dbe34f9390294c60c9.png"
+      }
     },
 	"2172910": {
       "name": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
