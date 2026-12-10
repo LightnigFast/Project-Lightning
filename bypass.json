@@ -1968,6 +1968,19 @@
     }
   },
   "OTHERS": {
+	"3468650": {
+      "name": "Cricket 26 - The Official Game of the Ashes",
+      "launch_steam": true,
+      "launch_exe": true,
+	  "exception": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": ["DirectX", "VC Redist"],
+      "errores": [
+        "If the game shows errors when opening, you need to install DirectX and VC Redist."
+      ],
+      "nombre_fix": "Cricket 26 - The Official Game of the Ashes",
+      "custom_images": {}
+    },
 	"2172910": {
       "name": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
       "launch_steam": false,
