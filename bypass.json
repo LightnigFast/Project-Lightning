@@ -1295,7 +1295,11 @@
         "If the game shows errors when opening, you need to install .NET, Microsoft VC redistributable and DirectX."
       ],
       "nombre_fix": "FINAL FANTASY RESONANCE - bypass",
-      "custom_images": {}
+      "custom_images": {
+		"cover_image": "https://cdn2.steamgriddb.com/grid/a5d1e73c0040d86e93c84cc56f0a4ada.png",
+		"hero_image_x2": "https://cdn2.steamgriddb.com/hero/99628bf91f1ce0e2071e9600fb50ac86.png",
+		"logo_img": "https://cdn2.steamgriddb.com/logo/5f7c462b3cce5caa0888a6e18028798f.png"
+	  }
     },
 	"4115450": {
       "name": "Phantom Blade Zero",
