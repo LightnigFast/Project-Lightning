@@ -16,6 +16,7 @@
       "name": "Riders Republic",
       "launch_steam": false,
       "launch_exe": true,
+	  "exclusion": true,
       "comentarios": "Enjoy the game ♥",
       "programas_necesarios": ["DirectX", ".NET", "Ubisoft Connect"],
       "errores": [
