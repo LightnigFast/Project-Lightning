@@ -1298,6 +1298,19 @@
     }
   },
   "DENUVO": {
+	"2288340": {
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "launch_steam": true,
+      "launch_exe": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": [".NET", "Microsoft VC redistributable", "DirectX"],
+      "errores": [
+        "If the game shows errors when opening, you need to install .NET, Microsoft VC redistributable and DirectX.",
+		"If the game doesn't work through Steam, go to the game's folder and launch the executable called `start_protected_game.exe`"
+      ],
+      "nombre_fix": "ACE COMBAT 8: WINGS OF THEVE - bypass",
+      "custom_images": {}
+    },
 	"1761390": {
       "name": "Hatsune Miku: Project DIVA Mega Mix+",
       "launch_steam": true,
