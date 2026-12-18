@@ -1298,6 +1298,18 @@
     }
   },
   "DENUVO": {
+	"1761390": {
+      "name": "Hatsune Miku: Project DIVA Mega Mix+",
+      "launch_steam": true,
+      "launch_exe": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": [".NET", "Microsoft VC redistributable", "DirectX"],
+      "errores": [
+        "If the game shows errors when opening, you need to install .NET, Microsoft VC redistributable and DirectX."
+      ],
+      "nombre_fix": "Hatsune Miku: Project DIVA Mega Mix+ - bypass",
+      "custom_images": {}
+    },
 	"2679460": {
       "name": "Metaphor: ReFantazio",
       "launch_steam": true,
