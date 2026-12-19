@@ -21,8 +21,7 @@
       "programas_necesarios": ["DirectX", ".NET", "Ubisoft Connect"],
       "errores": [
         "If the game shows errors when opening, you need to install DirectX, .NET, and Ubisoft Connect.",
-		"To launch the game, you need to use the Start.exe executable included in the game's root folder.",
-		"Only ZEN Mode is available. It is the only offline mode the game has, so please don't ask about the normal mode."
+		"To launch the game, you need to use the Start.exe executable included in the game's root folder."
       ],
       "nombre_fix": "Riders Republic - bypass",
       "custom_images": {}
