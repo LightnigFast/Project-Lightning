@@ -1311,6 +1311,18 @@
       "nombre_fix": "ACE COMBAT 8: WINGS OF THEVE - bypass",
       "custom_images": {}
     },
+	"1875830": {
+      "name": "Shin Megami Tensei V: Vengeance",
+      "launch_steam": true,
+      "launch_exe": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": [".NET", "Microsoft VC redistributable", "DirectX"],
+      "errores": [
+        "If the game shows errors when opening, you need to install .NET, Microsoft VC redistributable and DirectX."
+      ],
+      "nombre_fix": "Shin Megami Tensei V: Vengeance - bypass",
+      "custom_images": {}
+    },
 	"1761390": {
       "name": "Hatsune Miku: Project DIVA Mega Mix+",
       "launch_steam": true,
