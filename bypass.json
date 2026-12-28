@@ -2032,6 +2032,20 @@
     }
   },
   "PlayStation": {
+	"553850": {
+      "name": "HELLDIVERS™ 2",
+      "launch_steam": false,
+      "launch_exe": true,
+      "comentarios": "Enjoy the game ♥",
+      "programas_necesarios": ["DirectX", "VC Redist"],
+      "errores": [
+        "If the game shows errors when opening, you need to install DirectX and VC Redist.",
+		"Very important: to launch this game, you'll need to run the executable called Launcher.exe located in the game's main folder.",
+		"Second important thing: the bypass doesn't work with the latest version of the game. You'll need to go to Settings in the app, head to the LightningTools section, and check the Include .manifest files box. Once you've done that, add the game again through LightningTools and update your game on Steam."
+      ],
+      "nombre_fix": "HELLDIVERS 2 - bypass",
+      "custom_images": {}
+    },
     "2428810": {
       "name": "LEGO® Horizon Adventures™",
       "launch_steam": true,
