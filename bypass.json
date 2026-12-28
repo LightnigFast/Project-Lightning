@@ -1554,7 +1554,7 @@
       "custom_images": {}
     },
 	"3321460": {
-      "name": "Crimson Desert",
+      "name": "Crimson Desert Enhanced",
       "launch_steam": true,
       "launch_exe": true,
       "comentarios": "Enjoy the game ♥",
@@ -1562,7 +1562,7 @@
       "errores": [
         "If the game shows errors when opening, you need to install .NET 4.6.2, Microsoft VC redistributable 2022 and DirectX."
       ],
-      "nombre_fix": "Crimson Desert - bypass",
+      "nombre_fix": "Crimson Desert Enhanced - bypass",
       "custom_images": {}
     },
 	"2680010": {
