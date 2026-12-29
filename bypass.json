@@ -1560,7 +1560,9 @@
       "comentarios": "Enjoy the game ♥",
       "programas_necesarios": [".NET 4.6.2", "Microsoft VC redistributable 2022", "DirectX"],
       "errores": [
-        "If the game shows errors when opening, you need to install .NET 4.6.2, Microsoft VC redistributable 2022 and DirectX."
+        "If the game shows errors when opening, you need to install .NET 4.6.2, Microsoft VC redistributable 2022 and DirectX.",
+		"The bypass doesn't work with the latest version of the game. You'll need to go to Settings in the app, head to the LightningTools section, and check the Include .manifest files box. Once you've done that, add the game again through LightningTools and update your game on Steam.",
+		"If, after doing that, no update appears on Steam or it asks you to purchase the game, you just need to clear Steam's download cache."
       ],
       "nombre_fix": "Crimson Desert Enhanced - bypass",
       "custom_images": {}
